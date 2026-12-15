@@ -1,8 +1,0 @@
-{
-  "name": "touchline-football-manager",
-  "private": true,
-  "scripts": {
-    "dev": "python3 -m http.server 3002",
-    "start": "python3 -m http.server 3002"
-  }
-}
